@@ -131,7 +131,7 @@ Since this is a sandbox, things might look a little chaotic. To see my actual pr
 
 <br/>
 
-*"Every expert was once a beginner who refused to give up."* 🌱
+
 
 </div>
 

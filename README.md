@@ -12,23 +12,7 @@
 <br/>
 
 <div align="center">
-
-```text
-╔══════════════════════════════════════════════╗
-║                                              ║
-║        ♠   C A L L I N G   C A R D   ♠       ║
-║                                              ║
-║   "Tonight, at the stroke of curiosity,      ║
-║    I shall borrow your attention.            ║
-║                                              ║
-║    Target   : a working Python script        ║
-║    Method   : trial, error & documentation   ║
-║    Culprit  : a first-year CS student        ║
-║                                              ║
-║                  🌙  — Phantom Thief 1412    ║
-╚══════════════════════════════════════════════╝
-```
-
+  <img src="./card.svg" width="560" alt="Phantom Thief 1412 Calling Card" />
 </div>
 
 <br/>

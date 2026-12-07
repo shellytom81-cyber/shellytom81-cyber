@@ -78,8 +78,8 @@
 
 | 🎯 Target | 📜 Description | 🌙 Status |
 | :--- | :--- | :---: |
-| **SpaceSwap** | AI tool that checks if an appliance fits your room before you buy it | 🛠️ Plotting |
-| **BriefReady** | Website that reviews a project brief and helps make it ready | 🛠️ Plotting |
+| **Lazy App** | An app which is lazy🦥 | 🛠️ Plotting |
+| **Shadows of the white lady** | A game created during game-on night | 🛠️ Plotting |
 | **The Blueprint Room** | Small Python scripts, loops, and logic puzzles from my practice | 🧪 Experimenting |
 
 </div>

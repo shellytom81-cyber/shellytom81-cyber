@@ -90,8 +90,9 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=BAE6FD&icon_color=BAE6FD&text_color=CBD5E1&bg_color=1E293B&border_radius=16" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=BAE6FD&text_color=CBD5E1&bg_color=1E293B&border_radius=16" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=shellytom81-cyber&show_icons=true&theme=tokyonight&hide_border=true&title_color=BAE6FD&icon_color=BAE6FD&text_color=CBD5E1&bg_color=1E293B&border_radius=16" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=lakshmikrishna-hue&show_icons=true&theme=tokyonight&hide_border=true&title_color=BAE6FD&icon_color=BAE6FD&text_color=CBD5E1&bg_color=1E293B&border_radius=16" alt="GitHub Stats" />
+
 
 <br/>
 

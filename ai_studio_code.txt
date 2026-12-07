@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="100%" height="100%">
+  <defs>
+    <!-- Crisp Ivory Card Stock Gradient -->
+    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+
+    <!-- Subtle Light Shimmer Across Card -->
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0" />
+      <stop offset="45%" stop-color="#bae6fd" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#bae6fd" stop-opacity="0" />
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Physical Card Drop Shadow -->
+    <filter id="cardDrop" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity="0.38" />
+    </filter>
+
+    <!-- Soft Blue Glow for Seal -->
+    <filter id="sealGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Clip inside card for shimmer -->
+    <clipPath id="cardClip">
+      <rect x="20" y="16" width="600" height="328" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .shimmer {
+      animation: cardSweep 5.5s ease-in-out infinite;
+    }
+    .seal-pulse {
+      animation: sealBob 4s ease-in-out infinite;
+    }
+    .star-twinkle {
+      animation: twinkle 3s ease-in-out infinite;
+    }
+    .suit-fade {
+      animation: suitPulse 3.6s ease-in-out infinite;
+    }
+
+    @keyframes cardSweep {
+      0%   { transform: translateX(-650px); }
+      45%  { transform: translateX(650px); }
+      100% { transform: translateX(650px); }
+    }
+    @keyframes sealBob {
+      0%, 100% { transform: translate(525px, 238px) rotate(-8deg); }
+      50%      { transform: translate(525px, 234px) rotate(-5deg); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.9); }
+      50%      { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes suitPulse {
+      0%, 100% { opacity: 0.75; }
+      50%      { opacity: 1; }
+    }
+  </style>
+
+  <!-- Main Card Body -->
+  <rect x="20" y="16" width="600" height="328" rx="12" fill="url(#paperGrad)" filter="url(#cardDrop)" />
+
+  <!-- Subtle Diagonal Texture Lines -->
+  <g clip-path="url(#cardClip)" opacity="0.04" stroke="#0f172a" stroke-width="1">
+    <line x1="0" y1="360" x2="360" y2="0" />
+    <line x1="120" y1="360" x2="480" y2="0" />
+    <line x1="240" y1="360" x2="600" y2="0" />
+    <line x1="360" y1="360" x2="720" y2="0" />
+  </g>
+
+  <!-- Animated Light Shimmer -->
+  <g clip-path="url(#cardClip)">
+    <rect x="-200" y="0" width="640" height="360" fill="url(#shimmerGrad)" class="shimmer" />
+  </g>
+
+  <!-- Ornate Double Frame -->
+  <rect x="30" y="26" width="580" height="308" rx="8" fill="none" stroke="#1e293b" stroke-width="2" />
+  <rect x="35" y="31" width="570" height="298" rx="6" fill="none" stroke="#0284c7" stroke-width="0.9" stroke-opacity="0.55" />
+
+  <!-- Four Corner Playing Card Suits -->
+  <text x="48" y="54" font-size="16" fill="#0f172a" class="suit-fade">♠</text>
+  <text x="580" y="54" font-size="16" fill="#e11d48" class="suit-fade">♦</text>
+  <text x="48" y="316" font-size="16" fill="#0f172a" class="suit-fade">♣</text>
+  <text x="580" y="316" font-size="16" fill="#e11d48" class="suit-fade">♥</text>
+
+  <!-- Card Header -->
+  <text x="320" y="66" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" letter-spacing="5" fill="#0f172a">
+    ♠  CALLING CARD  ♠
+  </text>
+
+  <!-- Header Divider -->
+  <line x1="150" y1="82" x2="490" y2="82" stroke="#1e293b" stroke-width="1" opacity="0.25" />
+  <polygon points="320,78 324,82 320,86 316,82" fill="#0284c7" />
+
+  <!-- Calling Card Quote -->
+  <text x="68" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#1e293b">
+    "Tonight, at the stroke of curiosity,
+  </text>
+  <text x="78" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#1e293b">
+    I shall borrow your attention."
+  </text>
+
+  <!-- Target / Method / Culprit Details -->
+  <g font-family="'Courier New', Courier, monospace" font-size="14">
+    <text x="68" y="190" font-weight="bold" fill="#0284c7" letter-spacing="1.2">TARGET</text>
+    <text x="148" y="190" fill="#0f172a">:  a working Python script</text>
+
+    <text x="68" y="218" font-weight="bold" fill="#0284c7" letter-spacing="1.2">METHOD</text>
+    <text x="148" y="218" fill="#0f172a">:  trial, error &amp; documentation</text>
+
+    <text x="68" y="246" font-weight="bold" fill="#0284c7" letter-spacing="1.2">CULPRIT</text>
+    <text x="148" y="246" fill="#0f172a">:  a first-year CS student</text>
+  </g>
+
+  <!-- Signature Line -->
+  <line x1="68" y1="274" x2="435" y2="274" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4" />
+
+  <!-- Crescent Moon + Signature -->
+  <g transform="translate(80, 300)">
+    <path d="M-4,-8 A9,9 0 1,0 8,4 A7,7 0 1,1 -4,-8 Z" fill="#0284c7" />
+  </g>
+  <text x="98" y="305" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-style="italic" font-weight="bold" fill="#0f172a">
+    — Phantom Thief 1412
+  </text>
+
+  <!-- Kaito Kid Wax-Style Stamp & Top-Hat Emblem (Bottom Right) -->
+  <g class="seal-pulse" filter="url(#sealGlow)">
+    <!-- Outer Seal Ring -->
+    <circle cx="0" cy="0" r="46" fill="#1e293b" />
+    <circle cx="0" cy="0" r="41" fill="none" stroke="#bae6fd" stroke-width="1.2" stroke-dasharray="3 2" />
+    <circle cx="0" cy="0" r="35" fill="#0f172a" />
+
+    <!-- Minimal Kaito Kid Top Hat + Monocle Emblem -->
+    <g transform="translate(0, -6)">
+      <!-- Hat Crown -->
+      <path d="M-13,-20 L13,-20 L11,-4 L-11,-4 Z" fill="#f8fafc" />
+      <!-- Blue Ribbon -->
+      <rect x="-11.5" y="-9" width="23" height="4" fill="#38bdf8" />
+      <!-- Hat Brim -->
+      <ellipse cx="0" cy="-4" rx="20" ry="3.5" fill="#f8fafc" />
+      <!-- Monocle -->
+      <circle cx="6" cy="7" r="6" fill="none" stroke="#bae6fd" stroke-width="1.6" />
+      <line x1="11" y1="10" x2="14" y2="18" stroke="#bae6fd" stroke-width="1" stroke-dasharray="1.5 1.5" />
+      <!-- Cheeky Smile Line -->
+      <path d="M-8,10 Q-2,14 3,11" fill="none" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round" />
+    </g>
+
+    <!-- Stamp Number -->
+    <text x="0" y="27" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10" font-weight="bold" letter-spacing="2" fill="#bae6fd">
+      NO.1412
+    </text>
+  </g>
+
+  <!-- Tiny Sparkle Next to Seal -->
+  <path d="M562,188 L564,194 L570,196 L564,198 L562,204 L560,198 L554,196 L560,194 Z" fill="#0284c7" class="star-twinkle" />
+</svg>

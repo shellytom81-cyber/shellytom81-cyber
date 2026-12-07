@@ -1,28 +1,9 @@
-<!--
-  🌙 PHANTOM THIEF 1412 · SANDBOX PROFILE README
-  Before you paste: replace every YOUR_USERNAME with this account's GitHub username
-  (the stats cards need it to work).
--->
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8FAFC,50:BAE6FD,100:1E293B&text=Phantom%20Thief%201412&fontColor=1E293B&fontSize=44&fontAlignY=38&desc=%F0%9F%8C%99%20The%20moon%20is%20out.%20The%20code%20is%20about%20to%20be%20borrowed.&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Night sky banner" />
-
-<!-- 🖼️ Optional: swap the banner above with your own Kaito Kid / night sky art:
-<img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Kaito Kid night sky" />
--->
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=1E293B&center=true&vCenter=true&width=520&lines=%F0%9F%95%8A%EF%B8%8F+Welcome+to+the+sandbox+stage;%E2%99%A0%EF%B8%8F+Every+bug+is+just+a+hidden+trick;%F0%9F%8C%99+Break+it.+Tweak+it.+Fix+it.+Repeat." alt="Typing animation" />
-</a>
-
-<br/>
-
-🌙 &nbsp; ♠️ &nbsp; 🕊️ &nbsp; ♦️ &nbsp; 🧐 &nbsp; ♦️ &nbsp; 🕊️ &nbsp; ♠️ &nbsp; 🌙
-
+  <img src="./banner-full.svg" width="100%" alt="Phantom Thief : LK Banner" />
 </div>
 
 <br/>
+
 
 > [!NOTE]
 > ⚠️ **Unofficial / Sandbox Profile.** This is where I test wild coding ideas, break things without consequences, and keep messy drafts.
@@ -157,7 +138,6 @@ Since this is a sandbox, things might look a little chaotic. To see my actual pr
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F8FAFC,50:BAE6FD,100:1E293B&section=footer&reversal=true&animation=fadeIn" width="100%" alt="Footer" />
 
 🌙 &nbsp;♠️ &nbsp;🕊️ &nbsp;♦️ &nbsp;🌙
 

@@ -96,7 +96,7 @@
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=shellyom81-cyber&theme=tokyonight&hide_border=true&background=1E293B&ring=BAE6FD&fire=BAE6FD&currStreakLabel=BAE6FD&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&border_radius=16" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=shellytom81-cyber&theme=tokyonight&hide_border=true&background=1E293B&ring=BAE6FD&fire=BAE6FD&currStreakLabel=BAE6FD&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&border_radius=16" alt="GitHub Streak" />
 
 </div>
 

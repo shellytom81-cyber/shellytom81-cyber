@@ -1,0 +1,107 @@
+<svg width="850" height="460" viewBox="0 0 850 460" xmlns="http://w3.org">
+  <defs>
+    <!-- Midnight Phantom Sky Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09111e" />
+      <stop offset="50%" stop-color="#132542" />
+      <stop offset="100%" stop-color="#1e3a5f" />
+    </linearGradient>
+
+    <!-- Moon Glow -->
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#dbeafe" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glass Card Fill -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="850" height="460" rx="18" fill="url(#bgGrad)" />
+
+  <!-- Full Moon & Glow -->
+  <circle cx="145" cy="115" r="110" fill="url(#moonGlow)" />
+  <circle cx="145" cy="115" r="52" fill="#f8fafc" opacity="0.92" />
+  <circle cx="132" cy="102" r="10" fill="#cbd5e1" opacity="0.35" />
+  <circle cx="160" cy="128" r="14" fill="#cbd5e1" opacity="0.25" />
+
+  <!-- Decorative Stars & Sparkles -->
+  <g fill="#e0f2fe" opacity="0.8">
+    <circle cx="70" cy="240" r="1.5" />
+    <circle cx="230" cy="55" r="2" />
+    <circle cx="670" cy="48" r="2" />
+    <circle cx="790" cy="110" r="1.8" />
+    <circle cx="775" cy="340" r="2" />
+    <circle cx="95" cy="390" r="1.8" />
+    <path d="M 740 65 L 743 73 L 751 76 L 743 79 L 740 87 L 737 79 L 729 76 L 737 73 Z" />
+    <path d="M 105 315 L 107 321 L 113 323 L 107 325 L 105 331 L 103 325 L 97 323 L 103 321 Z" />
+  </g>
+
+  <!-- Floating Playing Cards (Kaito Kid Motif) -->
+  <g transform="translate(745, 165) rotate(14)">
+    <rect x="0" y="0" width="44" height="62" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="7" y="16" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#0f172a">A</text>
+    <text x="22" y="38" font-family="Georgia, serif" font-size="22" text-anchor="middle" fill="#0f172a">♠</text>
+  </g>
+
+  <g transform="translate(52, 295) rotate(-18)">
+    <rect x="0" y="0" width="42" height="58" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="7" y="15" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#dc2626">A</text>
+    <text x="21" y="36" font-family="Georgia, serif" font-size="20" text-anchor="middle" fill="#dc2626">♦</text>
+  </g>
+
+  <!-- Dove Silhouettes -->
+  <path d="M 655 58 C 665 45, 680 48, 688 56 C 680 57, 675 61, 673 67 C 668 62, 661 60, 655 58 Z" fill="#ffffff" opacity="0.85" />
+  <path d="M 765 385 C 778 370, 795 374, 804 384 C 794 385, 788 390, 786 397 C 780 391, 772 388, 765 385 Z" fill="#ffffff" opacity="0.85" />
+
+  <!-- Glassmorphic Profile Frame -->
+  <rect x="135" y="42" width="580" height="376" rx="16" fill="url(#glassGrad)" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="143" y="50" width="564" height="360" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1" />
+
+  <!-- Header Title -->
+  <text x="425" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" letter-spacing="4" fill="#ffffff" text-anchor="middle">
+    🎴 PROFILE 🎩
+  </text>
+  <line x1="210" y1="108" x2="640" y2="108" stroke="#93c5fd" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- ===================================================================== -->
+  <!-- EDITABLE TEXT ROWS: Change any text inside the <text> tags below!     -->
+  <!-- ===================================================================== -->
+
+  <!-- Row 1: Role -->
+  <text x="175" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#bae6fd">🎩 Role</text>
+  <line x1="335" y1="132" x2="335" y2="164" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+  <text x="355" y="146" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">First-Year Computer Science Student</text>
+  <text x="355" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">&amp; Curious Experimenter</text>
+  <line x1="175" y1="178" x2="675" y2="178" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Row 2: Current Quest -->
+  <text x="175" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#bae6fd">🗡️ Current Quest</text>
+  <line x1="335" y1="194" x2="335" y2="226" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+  <text x="355" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">Turning "I don't know" into</text>
+  <text x="355" y="227" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">"Let's figure it out"</text>
+  <line x1="175" y1="240" x2="675" y2="240" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Row 3: Focus -->
+  <text x="175" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#bae6fd">🌙 Focus</text>
+  <line x1="335" y1="256" x2="335" y2="288" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+  <text x="355" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">Beginner Python · Web Apps · Git &amp; Dev Tools</text>
+  <line x1="175" y1="298" x2="675" y2="298" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Row 4: Fun Fact -->
+  <text x="175" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#bae6fd">✨ Fun Fact</text>
+  <line x1="335" y1="314" x2="335" y2="346" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+  <text x="355" y="328" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">Officially a newbie, but this sandbox</text>
+  <text x="355" y="347" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">is my secret hideout 🕊️</text>
+  <line x1="175" y1="360" x2="675" y2="360" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Row 5: Pronouns -->
+  <text x="175" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#bae6fd">💫 Pronouns</text>
+  <line x1="335" y1="374" x2="335" y2="400" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+  <text x="355" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#f8fafc">She / Her</text>
+</svg>
